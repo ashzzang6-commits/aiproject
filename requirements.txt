@@ -11,3 +11,4 @@ scikit-learn
 statsmodels
 requests>=2.31.0
 geopy>=2.4.1
+google-genai>=1.0.0
